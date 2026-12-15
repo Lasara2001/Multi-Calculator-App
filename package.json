@@ -4,10 +4,10 @@
   "description": "A multi-calculator app with Age, Premium, and BMI calculators",
   "main": "index.js",
   "scripts": {
-    "build": "node init && webpack --mode production",
-    "dev": "node init && webpack serve --mode development",
-    "start": "node init && webpack serve --mode development --open",
-    "build-ts": "node init && tsc",
+    "build": "webpack --mode production",
+    "dev": "webpack serve --mode development",
+    "start": "webpack serve --mode development --open",
+    "build-ts": "tsc",
     "watch": "tsc -w"
   },
   "keywords": [
